@@ -1,14 +1,8 @@
-# 📱 Google Play Store Analytics
+# Google Play Store Analytics
 ### A Data-Driven Analysis of App Performance and User Engagement
-
-![Python](https://img.shields.io/badge/Python-3.11-blue)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-green)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-orange)
-![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-red)
-
 ---
 
-# 📌 Executive Summary
+# Summary
 
 The Google Play Store hosts millions of applications across diverse categories. Understanding which factors influence app popularity and user satisfaction can help developers and businesses make informed decisions.
 
@@ -16,7 +10,7 @@ This project analyzes over 10,000 Google Play Store applications using Python to
 
 ---
 
-# 🎯 Business Objectives
+# Objectives
 
 This project answers the following business questions:
 
@@ -31,7 +25,7 @@ This project answers the following business questions:
 
 ---
 
-# 📂 Dataset
+# Dataset
 
 **Source:** Kaggle
 L. Gupta, "Google Play Store Apps," Feb 2019. [Online]. Available: https://www.kaggle.com/lava18/google-play-store-apps
@@ -50,7 +44,7 @@ Dataset contains information including:
 
 ---
 
-# 🛠️ Technologies Used
+# Technologies Used
 
 - Python
 - Pandas
@@ -60,7 +54,7 @@ Dataset contains information including:
 
 ---
 
-# 🧹 Data Cleaning
+# Data Cleaning
 
 The following preprocessing steps were performed:
 
@@ -74,7 +68,7 @@ The following preprocessing steps were performed:
 
 ---
 
-# 📊 Exploratory Data Analysis
+# Exploratory Data Analysis
 
 The following analyses were performed:
 
@@ -89,44 +83,33 @@ The following analyses were performed:
 
 ---
 
-# 📈 Key Business Insights
+# Key Business Insights
 
-### 📌 Category Distribution
-
+### Category Distribution
 - Family contains the largest number of applications.
 - Game and Tools are also highly competitive categories.
-
----
-
-### 📌 User Demand
+### User Demand
 
 - Game is the most installed category.
 - Communication apps rank second in total installs.
 
----
-
-### 📌 Pricing Strategy
+### Pricing Strategy
 
 - Free applications dominate the Play Store in total installs.
 - Paid apps account for only a small fraction of overall downloads.
 
----
-
-### 📌 User Satisfaction
+### User Satisfaction
 
 - Events achieved the highest average rating.
 - Categories with fewer apps can have higher average ratings, so results should be interpreted carefully.
 
----
-
-### 📌 User Engagement
+### User Engagement
 
 - Applications with more installs generally receive more reviews.
 - This indicates a positive relationship between popularity and user engagement.
 
----
 
-## 📷 Sample Visualizations
+## Sample Visualizations
 
 ### Top Categories by Number of Apps
 
@@ -146,7 +129,7 @@ The following analyses were performed:
 
 ---
 
-# 📌 Limitations
+# Limitations
 
 - Install counts are provided as ranges (for example, "1,000,000,000+") rather than exact values.
 - Missing ratings were retained and excluded only from analyses requiring rating values.
@@ -154,7 +137,7 @@ The following analyses were performed:
 
 ---
 
-# 🔮 Future Improvements
+# Future Improvements
 
 - Build an interactive Power BI dashboard
 - Perform sentiment analysis on user reviews
@@ -163,7 +146,7 @@ The following analyses were performed:
 
 ---
 
-# 👩‍💻 Author
+# Author
 
 **Bellishree B M**
 
